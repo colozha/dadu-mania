@@ -1,0 +1,38 @@
+# Dependensi & hasil build
+node_modules/
+dist/
+*.tsbuildinfo
+.vite/
+
+# Hasil build Android (aturan lengkap ada di android/.gitignore)
+*.apk
+*.aab
+*.aar
+
+# Kunci & rahasia — JANGAN PERNAH di-commit
+*.jks
+*.keystore
+keystore.properties
+local.properties
+.env
+.env.*
+!.env.example
+*.pem
+*.p12
+google-services.json
+
+# Log & berkas sementara
+*.log
+npm-debug.log*
+.DS_Store
+Thumbs.db
+*.swp
+*~
+
+# Editor / IDE
+.idea/
+.vscode/
+*.iml
+
+# Pengaturan lokal Claude Code
+.claude/settings.local.json
